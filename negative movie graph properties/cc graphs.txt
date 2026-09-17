@@ -1,0 +1,22 @@
+0.2
+Uncorrected p-value: 0.030447
+t-value: -2.1866
+FDR-corrected p-value: 0.030447
+
+
+0.25
+Uncorrected p-value: 0.0034251
+t-value: -2.9779
+FDR-corrected p-value: 0.0034251
+
+
+0.3
+Uncorrected p-value: 0.0021574
+t-value: -3.1261
+FDR-corrected p-value: 0.0021574
+
+
+
+
+
+

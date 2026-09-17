@@ -1,0 +1,39 @@
+sigma- sparsity 0.2=
+mean1 =  1.7915 ; 
+mean2 = 1.5891; 
+std1 = 0.27388;     
+std2 =  0.2944;     
+
+t-statistic: 4.2222
+Degrees of freedom: 137.1899
+p-value: 4.3777e-05
+Critical t-value (threshold): 1.9774
+Result: The two groups have a statistically significant difference.
+
+
+sigma- sparsity 0.25=
+mean1 =  1.6145 ;  
+mean2 = 1.4625;   
+std1 = 0.21409;     
+std2 =  0.23381
+
+t-statistic: 4.0211
+Degrees of freedom: 136.6699
+p-value: 9.5332e-05
+Critical t-value (threshold): 1.9775
+Result: The two groups have a statistically significant difference.
+
+
+
+sigma- sparsity 0.3=
+mean1 =  1.4856 ;  
+mean2 = 1.3672;   
+std1 = 0.1669;   
+std2 =  0.1869
+
+
+t-statistic: 3.9618
+Degrees of freedom: 135.7276
+p-value: 0.00011963
+Critical t-value (threshold): 1.9776
+Result: The two groups have a statistically significant difference.
