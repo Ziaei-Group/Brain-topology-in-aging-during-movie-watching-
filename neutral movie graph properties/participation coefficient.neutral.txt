@@ -1,0 +1,28 @@
+    Region    Mean_PC     Std_PC     Mean_PCC    Std_PCC     T_Value     P_Value  
+    ______    _______    ________    ________    ________    _______    __________
+
+      1       0.81563    0.029889    0.82996     0.017693    -3.4456    0.00075372
+      2       0.82267     0.02884    0.84134     0.017244     -4.639         8e-06
+      3       0.81068    0.040717    0.83585     0.020367    -4.6112    8.9872e-06
+      4       0.82514     0.02208    0.84277     0.014495    -5.5815    1.2071e-07
+      5       0.82845    0.023182    0.84207     0.013975    -4.2042    4.6647e-05
+      6       0.79851    0.036524    0.82058     0.025792    -4.1286    6.2624e-05
+      7       0.81004    0.035145    0.83625      0.01925    -5.4598    2.1292e-07
+      8       0.78533    0.050314     0.8244     0.024965    -5.8013    4.2503e-08
+
+
+
+       0.00075372, 8e-06, 2.9354e-06, 1.2071e-07, 4.6647e-05, 6.2624e-05, 2.1292e-07, 4.2503e-08   
+   
+       
+      
+          
+           
+     Network 1: raw p = 0.0008, corrected p = 0.0008, significant = 1
+Network 2: raw p = 0.0000, corrected p = 0.0000, significant = 1
+Network 3: raw p = 0.0000, corrected p = 0.0000, significant = 1
+Network 4: raw p = 0.0000, corrected p = 0.0000, significant = 1
+Network 5: raw p = 0.0000, corrected p = 0.0001, significant = 1
+Network 6: raw p = 0.0001, corrected p = 0.0001, significant = 1
+Network 7: raw p = 0.0000, corrected p = 0.0000, significant = 1
+Network 8: raw p = 0.0000, corrected p = 0.0000, significant = 1
