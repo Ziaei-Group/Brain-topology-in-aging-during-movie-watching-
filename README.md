@@ -1,1 +1,1 @@
-This repo contains data from both neutral and negative movies that were included in the analyses for the paper on ÆOrganization of functional brain networks' architecture during negative movie watching in late adulthoodÆ 
+This repo contains data from both neutral and negative movies that were included in the analyses for the paper on "Organization of functional brain networks' architecture during negative movie watching in late adulthood" 
